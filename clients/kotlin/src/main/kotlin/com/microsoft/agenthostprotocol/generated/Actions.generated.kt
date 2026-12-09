@@ -1171,7 +1171,12 @@ data class ChatInputCompletedAction(
     /**
      * Optional final answer replacement, keyed by question ID
      */
-    val answers: Map<String, ChatInputAnswer>? = null
+    val answers: Map<String, ChatInputAnswer>? = null,
+    /**
+     * Additional provider-specific metadata about this completion.
+     */
+    @SerialName("_meta")
+    val meta: Map<String, JsonElement>? = null
 )
 
 @Serializable
